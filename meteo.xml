@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <MeteoData>
-  <LastUpdate>2026-12-06T03:03:04Z</LastUpdate>
-  <Temperature>-0.1</Temperature>
-  <FeelsLike>-3.4</FeelsLike>
-  <Humidity>67</Humidity>
+  <LastUpdate>2026-12-06T11:57:31Z</LastUpdate>
+  <Temperature>-4.4</Temperature>
+  <FeelsLike>-9.0</FeelsLike>
+  <Humidity>78</Humidity>
   <Precipitation>0.0</Precipitation>
-  <WindSpeed>2.9</WindSpeed>
-  <WindDirection>279</WindDirection>
-  <WeatherCode>0</WeatherCode>
+  <WindSpeed>10.1</WindSpeed>
+  <WindDirection>20</WindDirection>
+  <WeatherCode>3</WeatherCode>
 </MeteoData>
